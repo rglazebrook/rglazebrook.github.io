@@ -7,9 +7,9 @@ const posts = (await getCollection("writing", ({ data }) => import.meta.env.DEV 
 const fmt = new Intl.DateTimeFormat("en-US", { dateStyle: "long", timeZone: "UTC" });
 ---
 
-<Base title="Writing" description="Deep dives on design systems, accessible components, and front-end craft.">
+<Base title="Writing & Deep Dives" description="Writting and deep dives on hobbies, interests, and personal projects.">
   <div class="container">
-    <h1 class="py-6 text-2xl font-semibold">Writing</h1>
+    <h1 class="py-6 text-2xl font-semibold">Writing & Deep Dives</h1>
     <ul class="grid gap-8">
       {posts.map((post) => (
         <li>
